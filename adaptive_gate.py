@@ -86,13 +86,14 @@ def leading(states):
 
 
 class Engine:
-    def __init__(self, reader, layer, torch):
+    def __init__(self, reader, layer, torch, answer_ids=None):
         self.r, self.layer, self.torch = reader, layer, torch
+        self.positive, self.negative = (reader.yes, reader.no) if answer_ids is None else answer_ids
         self.block = reader.layers[layer]
         self.mean = self.axis = None
 
     def encode(self, row):
-        text = row["prefix"]+" "+row["item"]+"\nAnswer:"
+        text = row["prefix"]+" "+row["item"]+row.get("suffix","\nAnswer:")
         start = len(row["prefix"])+1
         end = start+len(row["item"])
         enc = self.r.tok(text, add_special_tokens=False, return_offsets_mapping=True)
@@ -140,7 +141,7 @@ class Engine:
                 handle.remove()
             if mode!="basis":
                 last = logits[ar,torch.tensor(lens,device=r.device)-1].float()
-                margin = last[:,r.yes].logsumexp(1)-last[:,r.no].logsumexp(1)
+                margin = last[:,self.positive].logsumexp(1)-last[:,self.negative].logsumexp(1)
                 observed["margin"] = margin.cpu().numpy()
         return observed
 
