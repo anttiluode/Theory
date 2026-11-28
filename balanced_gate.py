@@ -247,7 +247,7 @@ def self_test():
     assert {r["item"] for r in cal}.isdisjoint(r["item"] for r in test)
     assert {r["frame"] for r in test}=={2,3}
     y = labels(test)
-    off = (2*y-1)*np.repeat([1.,-1.],len(test)//4).repeat(2)
+    off = (2*y-1)*np.tile([1.,1.,-1.,-1.],len(test)//8).repeat(2)
     on = -off
     cross = crossover(off,on,y)
     assert cross["on_rescues"] == cross["off_rescues"] > 0
