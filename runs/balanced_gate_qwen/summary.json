@@ -1,0 +1,152 @@
+{
+  "n_items": 40,
+  "n_questions": 320,
+  "n_pairs": 160,
+  "policies": {
+    "off": {
+      "logp": -0.7915354237296698,
+      "accuracy": 0.58125,
+      "both_orders_accuracy": 0.23125,
+      "symmetrized_gold_margin": 0.487158203125,
+      "edit_rate": 0.0
+    },
+    "on": {
+      "logp": -0.792622516738948,
+      "accuracy": 0.58125,
+      "both_orders_accuracy": 0.2375,
+      "symmetrized_gold_margin": 0.491650390625,
+      "edit_rate": 1.0
+    },
+    "category_only": {
+      "logp": -0.7947822012828513,
+      "accuracy": 0.578125,
+      "both_orders_accuracy": 0.23125,
+      "symmetrized_gold_margin": 0.48623046875,
+      "edit_rate": 0.5
+    },
+    "task_fitted": {
+      "logp": -0.792622516738948,
+      "accuracy": 0.58125,
+      "both_orders_accuracy": 0.2375,
+      "symmetrized_gold_margin": 0.491650390625,
+      "edit_rate": 1.0
+    },
+    "global_offset": {
+      "logp": -0.7939882762915907,
+      "accuracy": 0.58125,
+      "both_orders_accuracy": 0.23125,
+      "symmetrized_gold_margin": 0.487158203125,
+      "edit_rate": null
+    },
+    "task_offset": {
+      "logp": -0.794473415313952,
+      "accuracy": 0.578125,
+      "both_orders_accuracy": 0.23125,
+      "symmetrized_gold_margin": 0.487158203125,
+      "edit_rate": null
+    },
+    "gated_task_offset": {
+      "logp": -0.7935461637777885,
+      "accuracy": 0.578125,
+      "both_orders_accuracy": 0.23125,
+      "symmetrized_gold_margin": 0.48776805644132654,
+      "edit_rate": null
+    },
+    "learned": {
+      "logp": -0.7912953069536774,
+      "accuracy": 0.58125,
+      "both_orders_accuracy": 0.2375,
+      "symmetrized_gold_margin": 0.4921875,
+      "edit_rate": 0.859375
+    }
+  },
+  "by_task": {
+    "category": {
+      "edited": 115,
+      "skipped": 45,
+      "on_rescues": 0,
+      "off_rescues": 0,
+      "pair_oracle_gain": 0.0017334311342264153,
+      "on_pair_accuracy": 0.15,
+      "off_pair_accuracy": 0.15,
+      "pair_oracle_accuracy": 0.15,
+      "single_oracle_accuracy": 0.51875,
+      "single_oracle_logp": -0.9920506256129504,
+      "pair_oracle_logp": -0.9937356743687573
+    },
+    "identity": {
+      "edited": 160,
+      "skipped": 0,
+      "on_rescues": 1,
+      "off_rescues": 0,
+      "pair_oracle_gain": 0.0016063424608330212,
+      "on_pair_accuracy": 0.325,
+      "off_pair_accuracy": 0.3125,
+      "pair_oracle_accuracy": 0.325,
+      "single_oracle_accuracy": 0.65,
+      "single_oracle_logp": -0.5804323519684186,
+      "pair_oracle_logp": -0.5816760304077165
+    }
+  },
+  "crossover": {
+    "on_rescues": 1,
+    "off_rescues": 0,
+    "pair_oracle_gain": 0.0038295713414329136,
+    "on_pair_accuracy": 0.2375,
+    "off_pair_accuracy": 0.23125,
+    "pair_oracle_accuracy": 0.2375,
+    "single_oracle_accuracy": 0.584375,
+    "single_oracle_logp": -0.7862414887906845,
+    "pair_oracle_logp": -0.787705852388237
+  },
+  "checks": {
+    "logp_ci_positive": false,
+    "within_task_routing": true,
+    "strict_crossover": false,
+    "strict_accuracy_beats_all": false
+  },
+  "gain_vs_best_baseline": 0.0002401167759923174,
+  "paired_item_ci": [
+    -0.001659475998569699,
+    0.001516727863510589
+  ],
+  "passed": false,
+  "selected_pc": 1,
+  "calibration_candidates": [
+    {
+      "on_rescues": 0,
+      "off_rescues": 2,
+      "pair_oracle_gain": 0.0023807838353493427,
+      "on_pair_accuracy": 0.22448979591836735,
+      "off_pair_accuracy": 0.22959183673469388,
+      "pair_oracle_accuracy": 0.22959183673469388,
+      "single_oracle_accuracy": 0.576530612244898,
+      "single_oracle_logp": -0.9324838124316598,
+      "pair_oracle_logp": -0.9338919043331313
+    },
+    {
+      "on_rescues": 0,
+      "off_rescues": 0,
+      "pair_oracle_gain": 0.0018756689798704596,
+      "on_pair_accuracy": 0.22959183673469388,
+      "off_pair_accuracy": 0.22959183673469388,
+      "pair_oracle_accuracy": 0.22959183673469388,
+      "single_oracle_accuracy": 0.5752551020408163,
+      "single_oracle_logp": -0.9341164448570953,
+      "pair_oracle_logp": -0.9349878184874167
+    },
+    {
+      "on_rescues": 0,
+      "off_rescues": 0,
+      "pair_oracle_gain": 0.0019605200507080145,
+      "on_pair_accuracy": 0.22959183673469388,
+      "off_pair_accuracy": 0.22959183673469388,
+      "pair_oracle_accuracy": 0.22959183673469388,
+      "single_oracle_accuracy": 0.5752551020408163,
+      "single_oracle_logp": -0.9374611061650324,
+      "pair_oracle_logp": -0.937987418733899
+    }
+  ],
+  "max_live_margin_error": 0.0,
+  "smoke": false
+}

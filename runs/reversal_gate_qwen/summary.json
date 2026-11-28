@@ -1,0 +1,93 @@
+{
+  "items": 40,
+  "pairs": 160,
+  "prompts": 320,
+  "policies": {
+    "off": {
+      "both_orders_correct": 155,
+      "per_prompt_accuracy": 0.984375,
+      "mean_gold_logp": -0.07333304683775313,
+      "mean_content_margin": 5.09755859375,
+      "mean_A_bias": -0.86337890625,
+      "same_letter_both_orders": 5
+    },
+    "on": {
+      "both_orders_correct": 154,
+      "per_prompt_accuracy": 0.98125,
+      "mean_gold_logp": -0.07287030250902303,
+      "mean_content_margin": 5.126171875,
+      "mean_A_bias": -0.8875,
+      "same_letter_both_orders": 6
+    },
+    "category_only": {
+      "both_orders_correct": 155,
+      "per_prompt_accuracy": 0.984375,
+      "mean_gold_logp": -0.07103321543363073,
+      "mean_content_margin": 5.133251953125,
+      "mean_A_bias": -0.865869140625,
+      "same_letter_both_orders": 5
+    },
+    "task_fitted": {
+      "both_orders_correct": 155,
+      "per_prompt_accuracy": 0.984375,
+      "mean_gold_logp": -0.07103321543363073,
+      "mean_content_margin": 5.133251953125,
+      "mean_A_bias": -0.865869140625,
+      "same_letter_both_orders": 5
+    },
+    "learned": {
+      "both_orders_correct": 155,
+      "per_prompt_accuracy": 0.984375,
+      "mean_gold_logp": -0.0714229817913113,
+      "mean_content_margin": 5.133251953125,
+      "mean_A_bias": -0.871142578125,
+      "same_letter_both_orders": 5
+    },
+    "letter_offset": {
+      "both_orders_correct": 156,
+      "per_prompt_accuracy": 0.9875,
+      "mean_gold_logp": -0.08183929503470218,
+      "mean_content_margin": 5.09755859375,
+      "mean_A_bias": -1.2068072342052267,
+      "same_letter_both_orders": 4
+    }
+  },
+  "knob": {
+    "both": 154,
+    "off_only": 1,
+    "on_only": 0,
+    "neither": 5,
+    "oracle": 155
+  },
+  "by_task": {
+    "identity": {
+      "both": 77,
+      "off_only": 1,
+      "on_only": 0,
+      "neither": 2,
+      "oracle": 78,
+      "pairs": 80,
+      "gate_on": 16,
+      "learned_correct": 78
+    },
+    "category": {
+      "both": 77,
+      "off_only": 0,
+      "on_only": 0,
+      "neither": 3,
+      "oracle": 77,
+      "pairs": 80,
+      "gate_on": 78,
+      "learned_correct": 77
+    }
+  },
+  "bidirectional_rescues": false,
+  "gain_vs_best_control": -0.00625,
+  "word_bootstrap_ci": [
+    -0.03125,
+    0.0
+  ],
+  "gate_passed": false,
+  "max_live_error": 0.0,
+  "max_pair_feature_difference": 0.0
+}
