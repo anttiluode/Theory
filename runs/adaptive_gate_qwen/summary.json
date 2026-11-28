@@ -1,0 +1,58 @@
+{
+  "n_items": 40,
+  "n_questions": 320,
+  "policies": {
+    "off": {
+      "logp": -0.7604735403015882,
+      "accuracy": 0.615625,
+      "edit_rate": 0.0
+    },
+    "on": {
+      "logp": -0.7339688305878695,
+      "accuracy": 0.628125,
+      "edit_rate": 1.0
+    },
+    "category_only": {
+      "logp": -0.7510778874575443,
+      "accuracy": 0.61875,
+      "edit_rate": 0.5
+    },
+    "task_fitted": {
+      "logp": -0.7339688305878695,
+      "accuracy": 0.628125,
+      "edit_rate": 1.0
+    },
+    "learned": {
+      "logp": -0.7342391246389218,
+      "accuracy": 0.628125,
+      "edit_rate": 0.925
+    }
+  },
+  "by_task": {
+    "category": {
+      "edited": 138,
+      "skipped": 22,
+      "edit_helped": 70,
+      "edit_hurt": 90,
+      "learned_gain_over_task_fitted": -0.00024190690379489785
+    },
+    "identity": {
+      "edited": 158,
+      "skipped": 2,
+      "edit_helped": 85,
+      "edit_hurt": 75,
+      "learned_gain_over_task_fitted": -0.0002986811983097924
+    }
+  },
+  "gain_vs_best_fixed": -0.0002702940510523451,
+  "paired_word_ci": [
+    -0.0008748625057492561,
+    0.00018485375459813928
+  ],
+  "within_task_routing": true,
+  "passed": false,
+  "paired_oracle_gain_over_off": 0.028324522191517675,
+  "smoke": false,
+  "max_live_margin_error": 0.0,
+  "live_logp": -0.7342391246389218
+}
